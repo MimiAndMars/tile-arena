@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 412" preserveAspectRatio="none">
+<filter id="wood" color-interpolation-filters="sRGB">
+ <feTurbulence type="fractalNoise" baseFrequency=".004 .22" numOctaves="4" stitchTiles="stitch" result="grain"/>
+ <feColorMatrix values=".35 0 0 0 .3  .26 0 0 0 .21  .15 0 0 0 .05  4 0 0 0 -1.79" in="grain"/>
+</filter><path filter="url(#wood)" opacity=".23" d="M0 0H860V412H0Z"/>
+</svg>

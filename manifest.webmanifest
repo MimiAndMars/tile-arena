@@ -1,0 +1,19 @@
+{
+  "name": "花砖竞技场 · Tile Arena",
+  "short_name": "花砖竞技场",
+  "description": "挑选花砖，铺出彩墙。单人挑战十三位棋手，或观战 AI 对局。",
+  "lang": "zh-Hans",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#fff6df",
+  "theme_color": "#103565",
+  "categories": ["games"],
+  "icons": [
+    {"src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "./maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
