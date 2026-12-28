@@ -1,6 +1,6 @@
 {
-  "name": "花砖竞技场 · Tile Arena",
-  "short_name": "花砖竞技场",
+  "name": "敦煌拾彩 · Tile Arena",
+  "short_name": "敦煌拾彩",
   "description": "挑选花砖，铺出彩墙。多人联机支持面对面扫码加入，也能分享邀请链接给异地朋友。还可离线挑战 13 位 AI 棋手、观战和复盘。",
   "lang": "zh-Hans",
   "id": "./",
@@ -9,7 +9,7 @@
   "display": "standalone",
   "orientation": "landscape",
   "background_color": "#fff6df",
-  "theme_color": "#103565",
+  "theme_color": "#fff0d7",
   "categories": ["games"],
   "icons": [
     {"src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},

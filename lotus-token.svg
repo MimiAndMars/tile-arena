@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50 100 100">
+  <defs>
+    <linearGradient id="gold" x2=".42" y2="1">
+      <stop stop-color="#a85113"/>
+      <stop offset=".18" stop-color="#fff5be"/>
+      <stop offset=".5" stop-color="#df8732"/>
+      <stop offset=".8" stop-color="#ffd582"/>
+      <stop offset="1" stop-color="#934611"/>
+    </linearGradient>
+    <radialGradient id="face" cx=".42" cy=".45" r=".58">
+      <stop stop-color="#fff0b9"/>
+      <stop offset=".78" stop-color="#f8c66c"/>
+      <stop offset="1" stop-color="#d9943e"/>
+    </radialGradient>
+    <path id="leaf" d="M-12-27Q-13-39-5-41Q-2-42 0-46Q2-42 5-41Q13-39 12-27Z" fill="url(#gold)" stroke="#ffe195" stroke-width="1.2"/>
+    <g id="pair">
+      <use href="#leaf"/>
+      <use href="#leaf" transform="rotate(45)"/>
+    </g>
+  </defs>
+  <circle r="50" fill="url(#gold)"/>
+  <circle r="46.5" fill="#a55215"/>
+  <use href="#pair"/>
+  <use href="#pair" transform="rotate(90)"/>
+  <use href="#pair" transform="rotate(180)"/>
+  <use href="#pair" transform="rotate(270)"/>
+  <circle r="32" fill="url(#face)" stroke="#945015" stroke-width="3.5"/>
+  <circle r="30" fill="none" stroke="#fff1b2" stroke-width="2.8"/>
+</svg>

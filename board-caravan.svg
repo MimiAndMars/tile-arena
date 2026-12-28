@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 260 180" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#dd8736" stop-opacity=".68"/>
+      <stop offset=".82" stop-color="#edb975" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#f8cb94" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glow" x2=".3" y2="1">
+      <stop stop-color="#efa83c"/>
+      <stop offset="1" stop-color="#ffcf8d"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="white" stop-opacity=".22"/>
+      <stop offset=".2" stop-color="white"/>
+      <stop offset=".78" stop-color="white"/>
+      <stop offset=".98" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="fade"><path d="M0 0H260V180H0Z" fill="url(#edge)"/></mask>
+    <path id="camel" d="M2 18Q4 16 4 11C5 7 6 6 8 6Q10 6 11 3C14 -2 16 1 17 5Q18 8 20 4Q23 -2 25 3L27 7Q29 10 30 7L32 1Q33 -2 36 -1L41 1Q42 4 36 4Q35 11 30 14L29 23L31 25H27L26 15H24L21 22L23 25H19L21 15H14L10 20L11 26H9L7 19L9 15L6 17L3 24L4 26H1L3 18L5 13Z"/>
+  </defs>
+  <g mask="url(#fade)">
+    <circle cx="66" cy="29" r="12" fill="url(#glow)" opacity=".56"/>
+    <g fill="#e8a44e" opacity=".48">
+      <path d="M8 43Q24 39 31 35Q42 32 49 40C55 46 73 42 87 46C64 44 45 48 43 44C41 41 37 40 28 42Q38 36 44 41Q48 45 59 44Q50 43 45 38Q42 34 29 38Z"/>
+      <path d="M58 40Q74 36 94 38C102 39 107 35 99 34Q85 33 91 29Q94 25 103 26C111 27 113 23 123 26C130 29 138 30 150 29Q134 33 124 29Q119 27 111 28C95 31 103 25 94 30Q92 32 104 32C111 32 111 38 106 39C99 42 83 37 58 40Z"/>
+    </g>
+    <path fill="url(#sand)" opacity=".44" d="M0 74Q24 58 38 59L55 62Q69 61 82 57L116 48Q124 46 139 52Q162 63 197 60Q223 60 260 54V92H0Z"/>
+    <path fill="url(#sand)" opacity=".76" d="M0 74Q31 79 54 73L94 65Q105 63 119 68Q134 72 147 72L179 70Q202 69 226 77V100H0Z"/>
+    <path fill="url(#sand)" opacity=".88" d="M0 95Q32 88 51 81C74 72 92 88 116 90Q138 95 175 89L181 118H0Z"/>
+    <path fill="#f8cc86" opacity=".31" d="M5 91Q38 78 48 78Q40 79 20 88L0 97ZM92 72Q127 69 153 77L175 78Q120 78 110 74L57 73Z"/>
+    <g fill="#b96d28" opacity=".83">
+      <use xlink:href="#camel" transform="translate(29 103) scale(.65)"/>
+      <use xlink:href="#camel" transform="translate(54 101) scale(.67)"/>
+      <use xlink:href="#camel" transform="translate(80 98) scale(.69)"/>
+    </g>
+    <path fill="url(#sand)" d="M0 128Q19 117 54 117Q83 117 117 112Q132 111 153 116L148 145H0Z"/>
+    <path fill="url(#sand)" opacity=".49" d="M0 152Q40 128 88 125Q108 125 119 121Q97 139 0 177Z"/>
+    <g fill="none" stroke="#e0a55c" stroke-width=".9" opacity=".58">
+      <path d="M8 76Q16 80 51 75T105 68M11 129Q30 120 59 119T123 114M8 134Q22 123 41 123M68 122Q77 119 94 119"/>
+    </g>
+  </g>
+</svg>

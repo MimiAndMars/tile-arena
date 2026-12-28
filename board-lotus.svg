@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 68">
+  <defs>
+    <g id="leaves">
+      <path d="M121 34C97 30 93 12 76 17C70 18 66 27 77 29C69 24 80 18 86 25C99 42 116 39 121 34ZM119 35C109 19 119 15 96 8C100 14 95 25 114 30Q117 34 119 35Z"/>
+      <path d="M120 33C88 31 90 55 68 49C50 43 46 25 30 27Q15 26 0 38Q28 20 46 38C64 58 83 64 101 45Q111 35 120 37ZM117 37Q105 36 92 58Q100 57 103 60Q116 57 117 37Z"/>
+      <path d="M73 32C68 35 58 32 59 24C62 1 100 20 102 2Q92 11 72 7Q46 6 50 26C53 41 75 42 84 32Q75 37 73 32Z"/>
+    </g>
+  </defs>
+  <g fill="#ddb153">
+    <use xlink:href="#leaves"/>
+    <use xlink:href="#leaves" transform="translate(240 0) scale(-1 1)"/>
+    <path d="M120 0Q105 16 120 30Q135 16 120 0ZM120 68Q109 54 120 39Q131 54 120 68Z"/>
+    <circle cx="120" cy="34" r="5"/>
+  </g>
+</svg>

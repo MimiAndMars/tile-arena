@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 155 75" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="red" x2=".4" y2=".8">
+      <stop stop-color="#f8c06c"/>
+      <stop offset=".45" stop-color="#cb5b22"/>
+      <stop offset="1" stop-color="#842713"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".15" y2=".97">
+      <stop stop-color="#f5b64e"/>
+      <stop offset=".43" stop-color="#ffedc9"/>
+      <stop offset="1" stop-color="#e39232"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#ce852b" stroke-linejoin="round" stroke-width="1">
+    <path fill="url(#red)" d="M1 8Q11 27 28 24C51 18 43 39 53 42C61 44 63 40 61 38Q73 43 64 51Q82 52 87 41Q89 36 80 39Q83 26 96 31Q106 36 103 49Q94 70 68 69L10 69Q0 59 1 8Z"/>
+    <path fill="#397367" d="M3 18C15 48 39 20 44 49C56 66 76 54 88 49Q99 44 112 55C128 67 139 58 154 69C133 65 122 75 106 65Q96 56 82 62C66 71 32 76 3 45Z"/>
+    <path fill="url(#gold)" d="M4 3Q10 18 23 18Q38 16 43 24Q49 29 55 26Q62 20 48 21C53 11 79 15 80 30Q81 43 64 43C74 47 82 43 87 40Q88 49 73 51Q61 53 56 45C50 38 45 45 41 39Q35 33 29 34C17 36 4 28 4 3Z"/>
+    <path fill="url(#gold)" d="M84 63Q61 72 53 66Q46 61 49 54Q51 48 42 47Q34 44 31 50Q29 55 35 55Q37 57 35 59Q28 63 23 54Q21 47 27 43Q35 38 46 42Q57 35 65 45Q76 59 90 49Q101 42 112 44C132 45 132 67 154 68Q136 70 126 63C115 56 106 50 95 54Q82 61 72 61Q75 64 84 63Z"/>
+  </g>
+  <path d="M2 16Q14 46 37 36M26 46Q32 38 50 46Q70 34 61 32Q54 34 56 38Q49 35 56 33M92 51C130 34 124 63 143 65M66 52Q81 65 96 53" fill="none" stroke="#fff1c6" stroke-width="1.2"/>
+</svg>
